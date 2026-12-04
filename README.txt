@@ -1,0 +1,2 @@
+Vault PWA
+Upload the contents of this folder to a GitHub Pages repository root (not the ZIP itself). Enable Pages from main / root. Open the HTTPS URL on your phone in Safari, then Share > Add to Home Screen > Open as Web App. Open online once before using offline. Existing Vault data: export Backup from the old app, then Restore in the new app. Never upload financial backups to a public repository. Data is local to each browser/app installation, not synced. Export backups regularly. Automatic bill entries are recorded on opening or focusing the app, not real payments.
